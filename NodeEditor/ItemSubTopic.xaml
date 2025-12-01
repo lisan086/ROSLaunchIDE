@@ -1,0 +1,14 @@
+﻿<UserControl x:Class="NodeEditor.ItemSubTopic"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:NodeEditor"
+             mc:Ignorable="d" 
+             d:DesignHeight="43.867" d:DesignWidth="282.667" Height="40" MinHeight="40">
+    <Grid Background="#FF737373" Margin="3">
+        <Label x:Name="labTopicName" Content="/chatter" Foreground="White" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="25,0,30,0"/>
+        <Ellipse x:Name="elConnectPoint" Fill="#FFF1F3F7" HorizontalAlignment="Left" Height="30" Stroke="Black" StrokeThickness="3" VerticalAlignment="Center" Width="30" Margin="-18,0,0,0"/>
+
+    </Grid>
+</UserControl>

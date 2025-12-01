@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Blend for Visual Studio Version 16
+VisualStudioVersion = 16.0.32228.343
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ROSLaunchIDE", "ROSLaunchIDE\ROSLaunchIDE.csproj", "{9CA7339C-CB59-441B-B6E9-C23D9FB4D815}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "rosbridge_client_common", "rosbridge_client_common\rosbridge_client_common.csproj", "{7167262B-09B1-435B-AC01-6A3F94449C72}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "rosbridge_client_desktop", "rosbridge_client_socket_for_desktop\rosbridge_client_desktop.csproj", "{7B7BA4BB-4789-400B-9373-20321A8FB966}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NodeEditor", "NodeEditor\NodeEditor.csproj", "{A28B8904-1FA4-4708-B4D6-D2F3994CE9A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CA7339C-CB59-441B-B6E9-C23D9FB4D815}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CA7339C-CB59-441B-B6E9-C23D9FB4D815}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CA7339C-CB59-441B-B6E9-C23D9FB4D815}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CA7339C-CB59-441B-B6E9-C23D9FB4D815}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7167262B-09B1-435B-AC01-6A3F94449C72}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7167262B-09B1-435B-AC01-6A3F94449C72}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7167262B-09B1-435B-AC01-6A3F94449C72}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7167262B-09B1-435B-AC01-6A3F94449C72}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7B7BA4BB-4789-400B-9373-20321A8FB966}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7B7BA4BB-4789-400B-9373-20321A8FB966}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7B7BA4BB-4789-400B-9373-20321A8FB966}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7B7BA4BB-4789-400B-9373-20321A8FB966}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A28B8904-1FA4-4708-B4D6-D2F3994CE9A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A28B8904-1FA4-4708-B4D6-D2F3994CE9A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A28B8904-1FA4-4708-B4D6-D2F3994CE9A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A28B8904-1FA4-4708-B4D6-D2F3994CE9A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF3D4827-8F7C-46C9-A108-3B5F723672A4}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,39 @@
+﻿<Window x:Class="ROSLaunchIDE.ROSTest"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ROSLaunchIDE"
+        mc:Ignorable="d"
+        Title="ROSTest" Height="450" Width="851.295">
+    <Grid>
+        <Button x:Name="BConROS" Content="连接" HorizontalAlignment="Left" VerticalAlignment="Top" Width="75" Margin="21.2,96.946,0,0" Click="BConROS_Click"/>
+        <Label Content="IP:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="34.33,23.6,0,0"/>
+        <TextBox x:Name="tbIp" HorizontalAlignment="Left" Height="23" TextWrapping="Wrap" Text="ws://192.168.169.129:9090" VerticalAlignment="Top" Width="174.4" Margin="63.09,23.6,0,0" VerticalContentAlignment="Center"/>
+        <Button x:Name="BDisConROS" Content="断开" HorizontalAlignment="Left" VerticalAlignment="Top" Width="75" Margin="145.867,96.946,0,0" Click="BDisConROS_Click"/>
+        <Ellipse x:Name="elStatus" Fill="#FFF4F4F5" HorizontalAlignment="Left" Height="25" Margin="63.09,54.08,0,0" Stroke="Black" VerticalAlignment="Top" Width="25"/>
+        <Label Content="状态:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="21.2,53.84,0,0"/>
+        <Button x:Name="BPubMsg" Content="Pub" HorizontalAlignment="Left" VerticalAlignment="Top" Width="75" Margin="263.2,153.867,0,0" Click="BPubMsg_Click"/>
+        <TextBox x:Name="tbPubMessage" HorizontalAlignment="Left" Height="23" TextWrapping="Wrap" Text="test" VerticalAlignment="Top" Width="174.4" Margin="71.22,150.107,0,0" VerticalContentAlignment="Center"/>
+        <Label Content="内容:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="29.33,147.867,0,0"/>
+        <Label Content="订阅内容:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="5.33,192.24,0,0"/>
+        <ListBox x:Name="listBoxSubMsg" HorizontalAlignment="Left" Height="218.16" VerticalAlignment="Top" Width="174.4" Margin="71.22,192.24,0,0"/>
+        <Button x:Name="BCallServer" Content="Call" HorizontalAlignment="Left" VerticalAlignment="Top" Width="75" Margin="620.933,25.48,0,0" Click="BCallServer_Click"/>
+        <Label Content="服务结果内容:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="328.11,59.84,0,0"/>
+        <ListBox x:Name="listBoxSubMsg_Copy" HorizontalAlignment="Left" Height="123.76" VerticalAlignment="Top" Width="174.4" Margin="418,59.84,0,0"/>
+        <TextBox x:Name="tbIntA" HorizontalAlignment="Left" Height="23" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="65.067" Margin="418,23.6,0,0" VerticalContentAlignment="Center"/>
+        <Label Content="a:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="393.476,22.48,0,0"/>
+        <TextBox x:Name="tbIntB" HorizontalAlignment="Left" Height="23" TextWrapping="Wrap" Text="2" VerticalAlignment="Top" Width="65.067" Margin="527.333,23.6,0,0" VerticalContentAlignment="Center"/>
+        <Label Content="b:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="502.809,22.48,0,0"/>
+        <Button x:Name="BCallServer_Copy" Content="Call" HorizontalAlignment="Left" VerticalAlignment="Top" Width="75" Margin="527.333,226.893,0,0" Click="BCallServer_Copy_Click"/>
+        <TextBox x:Name="tbIntA_Copy" HorizontalAlignment="Left" Height="23" TextWrapping="Wrap" Text="/rosapi/nodes" VerticalAlignment="Top" Width="125.067" Margin="375.6,225.013,0,0" VerticalContentAlignment="Center" RenderTransformOrigin="0.888,-3.983"/>
+        <Label Content="ROSAPI:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="310.676,222.773,0,0"/>
+        <Label Content="服务结果内容:" HorizontalAlignment="Left" VerticalAlignment="Top" Margin="285.71,267.84,0,0"/>
+        <ListBox x:Name="listBoxSubMsg_Copy1" HorizontalAlignment="Left" Height="140.96" VerticalAlignment="Top" Width="174.4" Margin="375.6,267.84,0,0"/>
+        <Button x:Name="bTest" Content="Button" HorizontalAlignment="Left" Height="25.24" Margin="620.933,67.893,0,0" VerticalAlignment="Top" Width="75" Click="bTest_Click"/>
+        <TreeView x:Name="tree1" HorizontalAlignment="Left" Height="254.933" VerticalAlignment="Top" Width="203.734" Margin="620.933,153.867,0,0"/>
+        <Button x:Name="BCallServer_Copy1" Content="获取NodeTopic" HorizontalAlignment="Left" VerticalAlignment="Top" Width="104.6" Margin="620.933,112.493,0,0" Height="30.374" Click="BCallServer_Copy1_Click"/>
+        <Button x:Name="BCallServer_Copy2" Content="导出Node" HorizontalAlignment="Left" VerticalAlignment="Top" Width="94.134" Margin="730.533,112.493,0,0" Height="30.374" Click="BCallServer_Copy2_Click"/>
+
+    </Grid>
+</Window>

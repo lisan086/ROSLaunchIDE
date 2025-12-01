@@ -1,0 +1,48 @@
+﻿<Window
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ROSLaunchIDE"
+        xmlns:NodeEditor="clr-namespace:NodeEditor;assembly=NodeEditor" x:Class="ROSLaunchIDE.Window1"
+        mc:Ignorable="d"
+        Title="Window1" Height="564.8" Width="946.435">
+    <Grid>
+        <NodeEditor:NodeEditorUI x:Name="nodeEditor" HorizontalAlignment="Left" Margin="10,10,0,10" Width="585.2" NodeSelectChanged="nodeEditor_NodeSelectChanged"/>
+        <TextBox x:Name="tbX" HorizontalAlignment="Left" Height="24.4" Margin="672,17.413,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="51.2"/>
+        <TextBox x:Name="tbY" HorizontalAlignment="Left" Height="24.4" Margin="672,46.813,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="51.2"/>
+        <Button x:Name="bGetNodePos" Content="获取坐标" HorizontalAlignment="Left" Height="27.2" Margin="620.8,76.213,0,0" VerticalAlignment="Top" Width="82.4" Click="bGetNodePos_Click"/>
+        <Button x:Name="bSetNodePos" Content="设置坐标" HorizontalAlignment="Left" Height="27.2" Margin="620.8,116.633,0,0" VerticalAlignment="Top" Width="82.4" Click="bSetNodePos_Click"/>
+        <Button x:Name="bAddNode" Content="添加Node" HorizontalAlignment="Left" Height="27.2" Margin="626.8,226.4,0,0" VerticalAlignment="Top" Width="82.4" Click="bAddNode_Click"/>
+        <Button x:Name="bDelNode" Content="删除Node" HorizontalAlignment="Left" Height="27.2" Margin="626.8,263.8,0,0" VerticalAlignment="Top" Width="82.4" Click="bDelNode_Click" RenderTransformOrigin="0.5,0.5"/>
+        <Button x:Name="bAddPub" Content="添加Pub" HorizontalAlignment="Left" Height="27.2" Margin="626.8,360.4,0,0" VerticalAlignment="Top" Width="82.4" Click="bAddPub_Click"/>
+        <Button x:Name="bDelPub" Content="删除Pub" HorizontalAlignment="Left" Height="27.2" Margin="726.035,360.4,0,0" VerticalAlignment="Top" Width="82.4" Click="bDelPub_Click"/>
+        <Button x:Name="bGetLinePos" Content="获取坐标" HorizontalAlignment="Left" Height="27.2" Margin="804,191.666,0,0" VerticalAlignment="Top" Width="82.4" Click="bGetLinePos_Click"/>
+        <Button x:Name="bSetLinePos" Content="设置坐标" HorizontalAlignment="Left" Height="27.2" Margin="804.8,158.233,0,0" VerticalAlignment="Top" Width="82.4" Click="bSetLinePos_Click"/>
+        <TextBox x:Name="tbLineX2" HorizontalAlignment="Left" Height="24.4" Margin="804,92.213,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="81.6"/>
+        <TextBox x:Name="tbLineY2" HorizontalAlignment="Left" Height="24.4" Margin="804.8,121.613,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="81.6"/>
+        <TextBox x:Name="tbLineX1" HorizontalAlignment="Left" Height="24.4" Margin="803.2,30.6,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="81.6"/>
+        <TextBox x:Name="tbLineY1" HorizontalAlignment="Left" Height="24.4" Margin="804,60,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="81.6"/>
+        <Label Content="X1:" HorizontalAlignment="Left" Height="24.4" Margin="761.2,30.6,0,0" VerticalAlignment="Top" Width="37"/>
+        <Label Content="Y1:" HorizontalAlignment="Left" Height="24.4" Margin="761.2,60,0,0" VerticalAlignment="Top" Width="37"/>
+        <Label Content="X2:" HorizontalAlignment="Left" Height="24.4" Margin="761.2,92.213,0,0" VerticalAlignment="Top" Width="37"/>
+        <Label Content="Y2:" HorizontalAlignment="Left" Height="24.4" Margin="761.2,121.613,0,0" VerticalAlignment="Top" Width="37"/>
+        <Button x:Name="bGetPubPoint" Content="获取Pub坐标" HorizontalAlignment="Left" Height="27.2" Margin="827.235,360.4,0,0" VerticalAlignment="Top" Width="82.4" Click="bGetPubPoint_Click"/>
+        <Label Content="Node_X1:" HorizontalAlignment="Left" Height="24.4" Margin="610,17.413,0,0" VerticalAlignment="Top"/>
+        <Label Content="Node_Y1:" HorizontalAlignment="Left" Height="24.4" Margin="610,46.813,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="tbNodeName" HorizontalAlignment="Left" Height="24.4" Margin="620.8,185.433,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="102.4"/>
+        <Label Content="Node_Name:" HorizontalAlignment="Left" Height="24.4" Margin="610.496,161.033,0,0" VerticalAlignment="Top"/>
+        <Label Content="Topic:" HorizontalAlignment="Left" Height="24.4" Margin="610.496,311.433,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="tbTopicName" HorizontalAlignment="Left" Height="24.4" Margin="659.769,315.433,0,0" TextWrapping="Wrap" Text="1" VerticalAlignment="Top" Width="102.4"/>
+        <Button x:Name="bAddSub" Content="添加Sub" HorizontalAlignment="Left" Height="27.2" Margin="626.8,392.6,0,0" VerticalAlignment="Top" Width="82.4" Click="bAddSub_Click"/>
+        <Button x:Name="bDelSub" Content="删除Sub" HorizontalAlignment="Left" Height="27.2" Margin="726.035,392.6,0,0" VerticalAlignment="Top" Width="82.4" Click="bDelSub_Click"/>
+        <Button x:Name="bGetSubPoint" Content="获取Sub坐标" HorizontalAlignment="Left" Height="27.2" Margin="827.235,392.6,0,0" VerticalAlignment="Top" Width="82.4" Click="bGetSubPoint_Click"/>
+        <Button x:Name="bAddNodes" Content="添加Nodes" HorizontalAlignment="Left" Height="27.2" Margin="626.8,437.2,0,0" VerticalAlignment="Top" Width="82.4" Click="bAddNodes_Click"/>
+        <Button x:Name="bAddNodesLines" Content="添加Lines" HorizontalAlignment="Left" Height="27.2" Margin="827.235,437.2,0,0" VerticalAlignment="Top" Width="82.4" Click="bAddNodesLines_Click"/>
+        <Button x:Name="bClearNodes" Content="清除Nodes" HorizontalAlignment="Left" Height="27.2" Margin="804.8,272.833,0,0" VerticalAlignment="Top" Width="82.4" Click="bClearNodes_Click"/>
+        <Button x:Name="bClearLine" Content="清除Lines" HorizontalAlignment="Left" Height="27.2" Margin="804.8,310.453,0,0" VerticalAlignment="Top" Width="82.4" Click="bClearLine_Click"/>
+        <Button x:Name="bAddNodes_Copy" Content="获取RosNodes" HorizontalAlignment="Left" Height="27.2" Margin="626.8,484,0,0" VerticalAlignment="Top" Width="82.4" Click="bAddNodes_Copy_Click"/>
+        <Button x:Name="bAddNodes_Copy1" Content="添加Topics" HorizontalAlignment="Left" Height="27.2" Margin="726.035,437.2,0,0" VerticalAlignment="Top" Width="82.4" Click="bAddNodes_Copy1_Click"/>
+
+    </Grid>
+</Window>

@@ -1,0 +1,17 @@
+﻿<dxdb:SidebarWindow
+        xmlns:dxdb="http://schemas.devexpress.com/winfx/2008/xaml/demobase"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ROSLaunchIDE"
+        xmlns:NodeEditor="clr-namespace:NodeEditor;assembly=NodeEditor" xmlns:dx="http://schemas.devexpress.com/winfx/2008/xaml/core" x:Class="ROSLaunchIDE.MainWindow"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="600" Width="800" Icon="{dx:DXImage SvgImages/Actions/NewTableStyle.svg}" ShowBackButton="False" ShowStatusPanel="False">
+    <!--<Grid>
+
+        <NodeEditor:NodeEditorUI HorizontalAlignment="Left" Height="254.4" Margin="96.6,113.4,0,0" VerticalAlignment="Top" Width="588.8"/>
+
+    </Grid>-->
+    <dxdb:DemoBaseControl />
+</dxdb:SidebarWindow>
